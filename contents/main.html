@@ -31,7 +31,7 @@ Recent news
 <strong><font color="green">Migrating from McStas 2.x to 3.x? - <a href="https://github.com/mccode-dev/McCode/wiki">Use the wiki-based guides</a></font></strong>
 </center>
 <hr>
-<h2>Changes in McStas/McXtrace 3.11.2</h2>
+<h2>December 10th, 2026: Changes in McStas/McXtrace 3.11.2</h2>
 <h3>Highlights</h3>
 <ul>
 <li><strong>Physics and unit fixes</strong>: <code>focus_aw</code>/<code>focus_ah</code> are now converted from degrees to radians in <code>Magnon_bcc</code>, <code>Sans_spheres</code>, <code>Phonon_BvK_PG</code> and all <code>SasView_*</code> components (and in McXtrace <code>Fluorescence</code>, <code>FluoPowder</code>, <code>FluoCrystal</code>, <code>Saxs_spheres</code> and <code>SasView_*</code>). <code>Magnon_bcc</code> weights were 629.6 times too large, <code>Single_magnetic_crystal</code> could not reach most reflections, and <code>KDSource</code> weights from <code>MCPL_output</code> files with <code>weight_mode=1</code> were about 1e8 too high. <em>Note: results for these components change, some substantially.</em> By <a href="https://github.com/henrikjacobsenfys">@henrikjacobsenfys</a>, <a href="https://github.com/ebknudsen">@ebknudsen</a> and <a href="https://github.com/willend">@willend</a>.</li>
